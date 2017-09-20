@@ -1,5 +1,3 @@
-# Collab Setup Guide
-
 This guide will assist you in setting up Collab in your local environment.
 
 ## 1. Install Git
