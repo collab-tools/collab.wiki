@@ -1,1 +1,0 @@
-Front-end Architecture and Implementation
