@@ -12,9 +12,9 @@
 
 [[Overview]]
 
-[[Front-end Architecture & Implementation]]
+[[Front-end Architecture]]
 
-[[Back-end Architecture & Implementation]]
+[[Back-end Architecture]]
 
 ### Appendix
 
