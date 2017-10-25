@@ -16,6 +16,8 @@
 
 [[Back-end Architecture]]
 
+[[Database Schema]]
+
 ### Appendix
 
 [[Vagrant]]
