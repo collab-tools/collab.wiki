@@ -18,6 +18,8 @@
 
 [[Database Schema]]
 
+[[Project Organization]]
+
 ### Appendix
 
 [[Vagrant]]
